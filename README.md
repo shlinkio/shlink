@@ -32,6 +32,10 @@ You can learn how to use the official docker image by reading [the docs](https:/
 
 The idea is that you can just generate a container using the image and provide the custom config via env vars.
 
+You can also deploy it on your own server with [Appdonia](https://appdonia.com):
+
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/shlink)
+
 ## Self-hosted
 
 First, make sure the host where you are going to run shlink fulfills these requirements:
